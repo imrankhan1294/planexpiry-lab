@@ -66,6 +66,10 @@ Cells count effects, not requests. In the split-receipt failure there are **two 
 
 These are 12 selected synthetic fixtures, not an estimate of failure rates. The caller assumes the same upstream task ID is recovered and the provider owns the effect and receipt in one durable transaction. The demo does not cover power loss, an external provider without idempotency, or unknown remote status. When a provider cannot prove the outcome, the safe response is to hold for reconciliation, not issue a new token. Related prior art: [AWS Builders’ Library on safe retries](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/).
 
+## Can a buffered result outlive approval?
+
+[Read Delivery Witness](read-delivery-witness/) compares checking at read start with rechecking at release, using an offline queue and fictional records. In a 64-case timing and routing grid, both policies delivered all four valid results. Only the release check held results when authority had changed or could not be verified. The cost was one additional decision per buffered result.
+
 ## Where the guarantees stop
 
 - **Planning:** Exact dynamic programming maximizes expected resolution, then minimizes expected verification cost under the supplied priors. Those weights affect the order only.
