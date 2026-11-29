@@ -70,6 +70,10 @@ These are 12 selected synthetic fixtures, not an estimate of failure rates. The 
 
 [Read Delivery Witness](read-delivery-witness/) compares checking at read start with rechecking at release, using an offline queue and fictional records. In a 64-case timing and routing grid, both policies delivered all four valid results. Only the release check held results when authority had changed or could not be verified. The cost was one additional decision per buffered result.
 
+## When the replay window expires
+
+[Replay Window](replay-window/) compares three retry policies for a fictional print order. Reusing a forgotten request key can duplicate the effect. In this 12-case fixture, reconciling at expiry avoided both duplicates and completed two more cases than stopping at expiry, but it still held on stale index misses.
+
 ## Where the guarantees stop
 
 - **Planning:** Exact dynamic programming maximizes expected resolution, then minimizes expected verification cost under the supplied priors. Those weights affect the order only.
