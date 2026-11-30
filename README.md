@@ -82,3 +82,7 @@ These are 12 selected synthetic fixtures, not an estimate of failure rates. The 
 - **Scale:** The exact planner is capped at eight Boolean facts. The exhaustive fixed-order comparison is capped at six. Check costs, availability and shifts here are synthetic assumptions; none of the numbers establish production latency or safety.
 
 The research contribution here is the runnable comparison and failure cases, not a claim of inventing adaptive evaluation or concurrency control. Background: [stochastic Boolean function evaluation](https://arxiv.org/abs/1303.0726) and [HTTP conditional requests](https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.1).
+
+## When a completed scan misses an exception
+
+[Snapshot Witness](snapshot-witness/) compares continuing, holding, and restarting a paginated exception scan after the source changes. Across 660 synthetic changed-list cases, a bounded restart produced 330 exact reports and no wrong ones; continuing across revisions produced 318 wrong reports. The result is valid as of a snapshot, not as permission for a later write.

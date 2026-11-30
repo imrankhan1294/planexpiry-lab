@@ -1,0 +1,42 @@
+{
+  "stable": {
+    "splice": {
+      "exact": 16,
+      "wrong": 0,
+      "held": 0,
+      "calls": 33
+    },
+    "hold": {
+      "exact": 16,
+      "wrong": 0,
+      "held": 0,
+      "calls": 33
+    },
+    "restart": {
+      "exact": 16,
+      "wrong": 0,
+      "held": 0,
+      "calls": 33
+    }
+  },
+  "shifted": {
+    "splice": {
+      "exact": 177,
+      "wrong": 318,
+      "held": 165,
+      "calls": 1665
+    },
+    "hold": {
+      "exact": 0,
+      "wrong": 0,
+      "held": 660,
+      "calls": 1155
+    },
+    "restart": {
+      "exact": 330,
+      "wrong": 0,
+      "held": 330,
+      "calls": 1825
+    }
+  }
+}
