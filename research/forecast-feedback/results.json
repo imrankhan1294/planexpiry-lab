@@ -1,0 +1,78 @@
+{
+  "inputs": {
+    "Jan_Jun.csv": "c4ee108252941b43117f6284bd2aa0d7f9a27cfdc9089ff4e2ba66d553b9beec",
+    "Jul_Dec.csv": "f95f133a3d7b2f47e44c70ad0a6f5d3de5ad568394ad03faa00d2e5eed597318"
+  },
+  "stress_peak_mw": 162648,
+  "stress_peak_local_hour_ending": "2026-07-02T18:00:00-04:00",
+  "results": {
+    "lag_1h": {
+      "fixed": {
+        "jul_aug": {
+          "n": 1488,
+          "coverage": 0.8622,
+          "mean_width_mw": 39904.0,
+          "mean_interval_score_mw": 65613.6,
+          "max_consecutive_miss_hours": 55
+        },
+        "jul_1_through_3_local_hour_ending": {
+          "n": 72,
+          "coverage": 0.0278,
+          "mean_width_mw": 39904.0,
+          "mean_interval_score_mw": 347209.0,
+          "max_consecutive_miss_hours": 55
+        }
+      },
+      "rolling_28d": {
+        "jul_aug": {
+          "n": 1488,
+          "coverage": 0.9113,
+          "mean_width_mw": 49975.1,
+          "mean_interval_score_mw": 63708.2,
+          "max_consecutive_miss_hours": 51
+        },
+        "jul_1_through_3_local_hour_ending": {
+          "n": 72,
+          "coverage": 0.1389,
+          "mean_width_mw": 52250.5,
+          "mean_interval_score_mw": 248171.1,
+          "max_consecutive_miss_hours": 51
+        }
+      }
+    },
+    "lag_24h": {
+      "fixed": {
+        "jul_aug": {
+          "n": 1488,
+          "coverage": 0.8609,
+          "mean_width_mw": 39770.0,
+          "mean_interval_score_mw": 65664.5,
+          "max_consecutive_miss_hours": 55
+        },
+        "jul_1_through_3_local_hour_ending": {
+          "n": 72,
+          "coverage": 0.0278,
+          "mean_width_mw": 39770.0,
+          "mean_interval_score_mw": 348377.8,
+          "max_consecutive_miss_hours": 55
+        }
+      },
+      "rolling_28d": {
+        "jul_aug": {
+          "n": 1488,
+          "coverage": 0.9086,
+          "mean_width_mw": 50246.6,
+          "mean_interval_score_mw": 65868.9,
+          "max_consecutive_miss_hours": 52
+        },
+        "jul_1_through_3_local_hour_ending": {
+          "n": 72,
+          "coverage": 0.0972,
+          "mean_width_mw": 48476.5,
+          "mean_interval_score_mw": 276029.0,
+          "max_consecutive_miss_hours": 52
+        }
+      }
+    }
+  }
+}

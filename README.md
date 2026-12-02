@@ -86,3 +86,7 @@ The research contribution here is the runnable comparison and failure cases, not
 ## When a completed scan misses an exception
 
 [Snapshot Witness](snapshot-witness/) compares continuing, holding, and restarting a paginated exception scan after the source changes. Across 660 synthetic changed-list cases, a bounded restart produced 330 exact reports and no wrong ones; continuing across revisions produced 318 wrong reports. The result is valid as of a snapshot, not as permission for a later write.
+
+## Research: delayed feedback in electricity forecasts
+
+[Forecast Feedback](research/forecast-feedback/) uses public EIA demand data to test whether a rolling prediction interval adapts during a PJM demand spike. It covered 91% of evaluated hours at a simulated one-hour reporting delay, but only 14% of the 72-hour peak window. The replay includes the fixed baseline, reproducible commands, and tests for future-data leakage.
