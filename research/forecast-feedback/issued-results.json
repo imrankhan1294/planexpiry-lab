@@ -1,0 +1,123 @@
+{
+  "inputs_sha256": {
+    "pjm_rto_2026_jun_aug.csv": "02f53a2eb2e48dbd714f4b444291bd5ca17548737414564df138caceaaa7047e",
+    "Jan_Jun.csv": "c4ee108252941b43117f6284bd2aa0d7f9a27cfdc9089ff4e2ba66d553b9beec",
+    "Jul_Dec.csv": "f95f133a3d7b2f47e44c70ad0a6f5d3de5ad568394ad03faa00d2e5eed597318"
+  },
+  "vintage_audit": {
+    "archive_rows": 16560,
+    "at_or_after_target_start": 920,
+    "after_cutoff_before_target_start": 9016,
+    "unique_target_hours": 2208,
+    "selected_target_hours": 2208
+  },
+  "eia_event_peak": {
+    "eia_demand_mw": 162648,
+    "pjm_forecast_mw": 166074,
+    "weekly_naive_mw": 121815,
+    "hour_ending": "2026-07-02T18:00:00-04:00",
+    "forecast_evaluated_at": "2026-07-01T11:45:00-04:00"
+  },
+  "results": {
+    "lag_1h": {
+      "issued_pjm": {
+        "jul_aug": {
+          "n": 1488,
+          "coverage": 0.8878,
+          "mean_width_mw": 12647.2,
+          "mean_interval_score_mw": 16110.4,
+          "max_consecutive_miss_hours": 16,
+          "hits": 1321,
+          "mae_mw": 3385.03
+        },
+        "jul_1_to_3": {
+          "n": 72,
+          "coverage": 0.8056,
+          "mean_width_mw": 12116.4,
+          "mean_interval_score_mw": 17741.7,
+          "max_consecutive_miss_hours": 9,
+          "hits": 58,
+          "mae_mw": 3993.69
+        },
+        "calibration_count_range": [
+          672,
+          672
+        ]
+      },
+      "weekly_naive": {
+        "jul_aug": {
+          "n": 1488,
+          "coverage": 0.912,
+          "mean_width_mw": 49976.3,
+          "mean_interval_score_mw": 63433.5,
+          "max_consecutive_miss_hours": 43,
+          "hits": 1357,
+          "mae_mw": 10858.82
+        },
+        "jul_1_to_3": {
+          "n": 72,
+          "coverage": 0.1528,
+          "mean_width_mw": 52851.3,
+          "mean_interval_score_mw": 244790.2,
+          "max_consecutive_miss_hours": 43,
+          "hits": 11,
+          "mae_mw": 35263.47
+        },
+        "calibration_count_range": [
+          672,
+          672
+        ]
+      }
+    },
+    "lag_24h": {
+      "issued_pjm": {
+        "jul_aug": {
+          "n": 1488,
+          "coverage": 0.8891,
+          "mean_width_mw": 12626.3,
+          "mean_interval_score_mw": 16117.2,
+          "max_consecutive_miss_hours": 16,
+          "hits": 1323,
+          "mae_mw": 3385.03
+        },
+        "jul_1_to_3": {
+          "n": 72,
+          "coverage": 0.7917,
+          "mean_width_mw": 11922.4,
+          "mean_interval_score_mw": 17802.7,
+          "max_consecutive_miss_hours": 9,
+          "hits": 57,
+          "mae_mw": 3993.69
+        },
+        "calibration_count_range": [
+          664,
+          672
+        ]
+      },
+      "weekly_naive": {
+        "jul_aug": {
+          "n": 1488,
+          "coverage": 0.9086,
+          "mean_width_mw": 50209.7,
+          "mean_interval_score_mw": 65790.5,
+          "max_consecutive_miss_hours": 52,
+          "hits": 1352,
+          "mae_mw": 10858.82
+        },
+        "jul_1_to_3": {
+          "n": 72,
+          "coverage": 0.0833,
+          "mean_width_mw": 48648.9,
+          "mean_interval_score_mw": 275853.6,
+          "max_consecutive_miss_hours": 52,
+          "hits": 6,
+          "mae_mw": 35263.47
+        },
+        "calibration_count_range": [
+          664,
+          672
+        ]
+      }
+    }
+  }
+}

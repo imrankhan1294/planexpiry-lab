@@ -29,3 +29,7 @@ python3 replay.py data/Jan_Jun.csv data/Jul_Dec.csv
 The December 2 snapshot hashes are in `results.json`. The EIA files are mutable, so a newer snapshot can differ. Only raw reported `Demand (MW)` is used, never the day-ahead forecast field. The evaluation is July 1 00:00 to September 1 00:00 Eastern, exclusive of the end, keyed to hour-ending timestamps; July 1 00:00 to July 4 00:00 is the event slice. This is a revised-data replay with simulated—not archived observed—release times. The event was selected because EIA documented the peak. There is no counterfactual weather control, and one event with a weak point forecast does not measure general conformal performance.
 
 Recent context: [DistMatch, ICML 2026](https://proceedings.mlr.press/v306/menadjiev26a.html) studies sequential conformal prediction when distributions change. [Wang and Hyndman’s working paper](https://robjhyndman.com/publications/cpts.html) studies conformal prediction with delayed errors for multistep forecasts. This replay compares two simpler baselines; it does not implement either paper. See [EIA data and revisions](https://www.eia.gov/electricity/930-content/about.html).
+
+## Follow-up: forecasts that were actually issued
+
+[The archived-vintage replay](ISSUED_FORECASTS.md) compares PJM's published forecasts with the weekly baseline at the same previous-day decision cutoff.
