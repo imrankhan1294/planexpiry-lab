@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 385" role="img" aria-labelledby="title desc">
+<title id="title">Does the newest labeled context improve ranking?</title>
+<desc id="desc">Each bar compares the recent context against the mean of four uniform draws on the same held-out block. Exact results are in the companion table.</desc>
+<rect width="950" height="385" rx="14" fill="#f7f8fa"/>
+<g font-family="sans-serif" fill="#172436">
+<text x="35" y="43" font-size="28" font-weight="700">Does the newest labeled context improve ranking?</text>
+<text x="35" y="72" font-size="17">Average precision: recent minus uniform, percentage points. No gap.</text>
+<line x1="485" y1="108" x2="485" y2="316" stroke="#83919f"/>
+<text x="225" y="103" text-anchor="middle" font-size="14">Uniform ahead</text>
+<text x="745" y="103" text-anchor="middle" font-size="14">Recent ahead</text>
+<text x="35" y="151" font-size="16">Block 1</text>
+<rect x="485" y="133" width="156" height="15" rx="3" fill="#2e72a8"/>
+<text x="651" y="145" font-size="14" text-anchor="start">+4.23</text>
+<rect x="485" y="155" width="16" height="15" rx="3" fill="#a25524"/>
+<text x="511" y="167" font-size="14" text-anchor="start">+0.43</text>
+<text x="35" y="216" font-size="16">Block 2</text>
+<rect x="417" y="198" width="68" height="15" rx="3" fill="#2e72a8"/>
+<text x="407" y="210" font-size="14" text-anchor="end">-1.85</text>
+<rect x="470" y="220" width="15" height="15" rx="3" fill="#a25524"/>
+<text x="460" y="232" font-size="14" text-anchor="end">-0.42</text>
+<text x="35" y="281" font-size="16">Block 3</text>
+<rect x="170" y="263" width="315" height="15" rx="3" fill="#2e72a8"/>
+<text x="160" y="275" font-size="14" text-anchor="end">-8.53</text>
+<rect x="191" y="285" width="294" height="15" rx="3" fill="#a25524"/>
+<text x="181" y="297" font-size="14" text-anchor="end">-7.97</text>
+<circle cx="40" cy="350" r="6" fill="#2e72a8"/><text x="53" y="355" font-size="15">Logistic regression</text>
+<circle cx="235" cy="350" r="6" fill="#a25524"/><text x="249" y="355" font-size="15">TabICLv2</text>
+</g></svg>

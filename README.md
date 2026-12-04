@@ -90,3 +90,7 @@ The research contribution here is the runnable comparison and failure cases, not
 ## Research: delayed feedback in electricity forecasts
 
 [Forecast Feedback](research/forecast-feedback/) uses public EIA demand data to test whether a rolling prediction interval adapts during a PJM demand spike. It covered 91% of evaluated hours at a simulated one-hour reporting delay, but only 14% of the 72-hour peak window. The replay includes the fixed baseline, reproducible commands, and tests for future-data leakage.
+
+## Research: how recent should a model's examples be?
+
+[TabICLv2 chronological replay](research/tabicl-chronological-replay/) compares recent and historical training examples for a tabular foundation model and logistic regression. Recent examples improved ranking in the first held-out block and hurt in the next two under the primary setup. The experiment includes the fixed protocol, benchmark table, raw scores and reproduction commands.

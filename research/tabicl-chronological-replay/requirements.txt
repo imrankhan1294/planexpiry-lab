@@ -1,0 +1,5 @@
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+tabicl==2.2.0
+huggingface-hub==2.5.0
