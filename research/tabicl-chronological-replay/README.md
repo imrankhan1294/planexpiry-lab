@@ -32,3 +32,7 @@ The 500-row gap changes the middle block for TabICLv2: recent context then beats
 ## Reproducibility check
 
 All 60 planned conditions are present and seven tests passed. A second run matched all 30 logistic scores exactly, excluding timing. Independently recomputing all 15 no-gap TabICLv2 conditions changed average precision by at most 0.00000283 and Brier loss by at most 0.00000072. The reported rankings and rounded headline results did not change. The 500-row gap is a sensitivity check, not a second dataset.
+
+## Follow-up: probability calibration
+
+[The held-out calibration replay](calibration/) compares two fixed adjustments against raw scores and the previous positive rate on 3,188 later rows.
