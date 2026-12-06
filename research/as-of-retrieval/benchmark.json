@@ -1,0 +1,1164 @@
+{
+  "development": {
+    "budget": 3,
+    "cases": 140,
+    "stats": {
+      "lexical": {
+        "correct": 60,
+        "missed": 0,
+        "wrong": 80,
+        "answered": 140,
+        "read": 140
+      },
+      "newest": {
+        "correct": 60,
+        "missed": 0,
+        "wrong": 80,
+        "answered": 140,
+        "read": 140
+      },
+      "postfilter": {
+        "correct": 92,
+        "missed": 0,
+        "wrong": 48,
+        "answered": 116,
+        "read": 380
+      },
+      "prefilter": {
+        "correct": 120,
+        "missed": 0,
+        "wrong": 20,
+        "answered": 100,
+        "read": 180
+      },
+      "effectiveFirst": {
+        "correct": 120,
+        "missed": 0,
+        "wrong": 20,
+        "answered": 100,
+        "read": 140
+      }
+    },
+    "byPattern": {
+      "current": {
+        "lexical": {
+          "correct": 0,
+          "missed": 0,
+          "wrong": 20
+        },
+        "newest": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "postfilter": {
+          "correct": 8,
+          "missed": 0,
+          "wrong": 12
+        },
+        "prefilter": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "effectiveFirst": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        }
+      },
+      "future": {
+        "lexical": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "newest": {
+          "correct": 0,
+          "missed": 0,
+          "wrong": 20
+        },
+        "postfilter": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "prefilter": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "effectiveFirst": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        }
+      },
+      "late": {
+        "lexical": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "newest": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "postfilter": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "prefilter": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "effectiveFirst": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        }
+      },
+      "wrong-scope": {
+        "lexical": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "newest": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "postfilter": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "prefilter": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "effectiveFirst": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        }
+      },
+      "expired": {
+        "lexical": {
+          "correct": 0,
+          "missed": 0,
+          "wrong": 20
+        },
+        "newest": {
+          "correct": 0,
+          "missed": 0,
+          "wrong": 20
+        },
+        "postfilter": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "prefilter": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "effectiveFirst": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        }
+      },
+      "conflict": {
+        "lexical": {
+          "correct": 0,
+          "missed": 0,
+          "wrong": 20
+        },
+        "newest": {
+          "correct": 0,
+          "missed": 0,
+          "wrong": 20
+        },
+        "postfilter": {
+          "correct": 4,
+          "missed": 0,
+          "wrong": 16
+        },
+        "prefilter": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        },
+        "effectiveFirst": {
+          "correct": 20,
+          "missed": 0,
+          "wrong": 0
+        }
+      },
+      "missing-amendment": {
+        "lexical": {
+          "correct": 0,
+          "missed": 0,
+          "wrong": 20
+        },
+        "newest": {
+          "correct": 0,
+          "missed": 0,
+          "wrong": 20
+        },
+        "postfilter": {
+          "correct": 0,
+          "missed": 0,
+          "wrong": 20
+        },
+        "prefilter": {
+          "correct": 0,
+          "missed": 0,
+          "wrong": 20
+        },
+        "effectiveFirst": {
+          "correct": 0,
+          "missed": 0,
+          "wrong": 20
+        }
+      }
+    }
+  },
+  "held_out": [
+    {
+      "budget": 1,
+      "cases": 140,
+      "stats": {
+        "lexical": {
+          "correct": 60,
+          "missed": 0,
+          "wrong": 80,
+          "answered": 140,
+          "read": 140
+        },
+        "newest": {
+          "correct": 60,
+          "missed": 0,
+          "wrong": 80,
+          "answered": 140,
+          "read": 140
+        },
+        "postfilter": {
+          "correct": 80,
+          "missed": 0,
+          "wrong": 60,
+          "answered": 120,
+          "read": 140
+        },
+        "prefilter": {
+          "correct": 80,
+          "missed": 0,
+          "wrong": 60,
+          "answered": 120,
+          "read": 120
+        },
+        "effectiveFirst": {
+          "correct": 120,
+          "missed": 0,
+          "wrong": 20,
+          "answered": 100,
+          "read": 100
+        }
+      },
+      "byPattern": {
+        "current": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "postfilter": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "prefilter": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "future": {
+          "lexical": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "late": {
+          "lexical": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "newest": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "wrong-scope": {
+          "lexical": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "newest": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "expired": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "conflict": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "prefilter": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "missing-amendment": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "prefilter": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "effectiveFirst": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          }
+        }
+      }
+    },
+    {
+      "budget": 2,
+      "cases": 140,
+      "stats": {
+        "lexical": {
+          "correct": 60,
+          "missed": 0,
+          "wrong": 80,
+          "answered": 140,
+          "read": 140
+        },
+        "newest": {
+          "correct": 60,
+          "missed": 0,
+          "wrong": 80,
+          "answered": 140,
+          "read": 140
+        },
+        "postfilter": {
+          "correct": 84,
+          "missed": 0,
+          "wrong": 56,
+          "answered": 120,
+          "read": 272
+        },
+        "prefilter": {
+          "correct": 100,
+          "missed": 0,
+          "wrong": 40,
+          "answered": 120,
+          "read": 160
+        },
+        "effectiveFirst": {
+          "correct": 120,
+          "missed": 0,
+          "wrong": 20,
+          "answered": 100,
+          "read": 140
+        }
+      },
+      "byPattern": {
+        "current": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "postfilter": {
+            "correct": 4,
+            "missed": 0,
+            "wrong": 16
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "future": {
+          "lexical": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "late": {
+          "lexical": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "newest": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "wrong-scope": {
+          "lexical": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "newest": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "expired": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "conflict": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "prefilter": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "missing-amendment": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "prefilter": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "effectiveFirst": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          }
+        }
+      }
+    },
+    {
+      "budget": 3,
+      "cases": 140,
+      "stats": {
+        "lexical": {
+          "correct": 60,
+          "missed": 0,
+          "wrong": 80,
+          "answered": 140,
+          "read": 140
+        },
+        "newest": {
+          "correct": 60,
+          "missed": 0,
+          "wrong": 80,
+          "answered": 140,
+          "read": 140
+        },
+        "postfilter": {
+          "correct": 92,
+          "missed": 0,
+          "wrong": 48,
+          "answered": 116,
+          "read": 380
+        },
+        "prefilter": {
+          "correct": 120,
+          "missed": 0,
+          "wrong": 20,
+          "answered": 100,
+          "read": 180
+        },
+        "effectiveFirst": {
+          "correct": 120,
+          "missed": 0,
+          "wrong": 20,
+          "answered": 100,
+          "read": 140
+        }
+      },
+      "byPattern": {
+        "current": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "postfilter": {
+            "correct": 8,
+            "missed": 0,
+            "wrong": 12
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "future": {
+          "lexical": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "late": {
+          "lexical": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "newest": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "wrong-scope": {
+          "lexical": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "newest": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "expired": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "conflict": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 4,
+            "missed": 0,
+            "wrong": 16
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "missing-amendment": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "prefilter": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "effectiveFirst": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          }
+        }
+      }
+    },
+    {
+      "budget": 5,
+      "cases": 140,
+      "stats": {
+        "lexical": {
+          "correct": 60,
+          "missed": 0,
+          "wrong": 80,
+          "answered": 140,
+          "read": 140
+        },
+        "newest": {
+          "correct": 60,
+          "missed": 0,
+          "wrong": 80,
+          "answered": 140,
+          "read": 140
+        },
+        "postfilter": {
+          "correct": 108,
+          "missed": 0,
+          "wrong": 32,
+          "answered": 108,
+          "read": 512
+        },
+        "prefilter": {
+          "correct": 120,
+          "missed": 0,
+          "wrong": 20,
+          "answered": 100,
+          "read": 180
+        },
+        "effectiveFirst": {
+          "correct": 120,
+          "missed": 0,
+          "wrong": 20,
+          "answered": 100,
+          "read": 140
+        }
+      },
+      "byPattern": {
+        "current": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "postfilter": {
+            "correct": 16,
+            "missed": 0,
+            "wrong": 4
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "future": {
+          "lexical": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "late": {
+          "lexical": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "newest": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "wrong-scope": {
+          "lexical": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "newest": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "expired": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "conflict": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 12,
+            "missed": 0,
+            "wrong": 8
+          },
+          "prefilter": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          },
+          "effectiveFirst": {
+            "correct": 20,
+            "missed": 0,
+            "wrong": 0
+          }
+        },
+        "missing-amendment": {
+          "lexical": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "newest": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "postfilter": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "prefilter": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          },
+          "effectiveFirst": {
+            "correct": 0,
+            "missed": 0,
+            "wrong": 20
+          }
+        }
+      }
+    }
+  ]
+}
