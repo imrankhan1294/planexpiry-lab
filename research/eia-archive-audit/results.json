@@ -1,0 +1,57 @@
+{
+  "archive_members": {
+    "oct": {
+      "eia930-2026half1-balance.csv": {
+        "crc": "78aeadcb",
+        "bytes": 47107225
+      },
+      "eia930-2026half1-interchange.csv": {
+        "crc": "0e84cf41",
+        "bytes": 102230680
+      },
+      "eia930-2026half1-subregion.csv": {
+        "crc": "5cab683b",
+        "bytes": 26892164
+      }
+    },
+    "nov": {
+      "eia930-2026half1-balance.csv": {
+        "crc": "bae1cb08",
+        "bytes": 47106615
+      },
+      "eia930-2026half1-interchange.csv": {
+        "crc": "224e9ef5",
+        "bytes": 102230990
+      },
+      "eia930-2026half1-subregion.csv": {
+        "crc": "a290a2d5",
+        "bytes": 26892163
+      }
+    }
+  },
+  "MISO": {
+    "keys": 4344,
+    "counts": {
+      "both_missing": 14,
+      "unchanged_numeric": 4330
+    },
+    "max_abs_revision": null
+  },
+  "all": {
+    "keys": 260590,
+    "counts": {
+      "both_missing": 32665,
+      "unchanged_numeric": 227925
+    },
+    "max_abs_revision": null
+  },
+  "independent": {
+    "changed_balance_rows": 2182,
+    "field_changes": {
+      "Sum(Valid DIBAs) (MW)": 2182
+    },
+    "authorities": {
+      "PSCO": 2182
+    }
+  }
+}
