@@ -100,15 +100,9 @@ def main():
         selected, audit = select_vintages(csv.DictReader(stream))
     obs = read_pjm(args.balance)
     targets = list(range(START, STOP, H))
-    peak = max((obs[t], t) for t in targets if t < STRESS_STOP)
-    t = peak[1]
     print(json.dumps({
         "inputs_sha256": {p.name: checksum(p) for p in [args.forecast, *args.balance]},
         "vintage_audit": audit,
-        "eia_event_peak": {"eia_demand_mw": peak[0], "pjm_forecast_mw": selected[t][1],
-                           "weekly_naive_mw": obs[t-WEEK],
-                           "hour_ending": datetime.fromtimestamp(t, EAST).isoformat(),
-                           "forecast_evaluated_at": datetime.fromtimestamp(selected[t][0], EAST).isoformat()},
         "results": {f"lag_{lag}h": evaluate(obs, selected, lag, targets) for lag in (1, 24)}
     }, indent=2))
 

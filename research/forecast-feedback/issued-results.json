@@ -11,13 +11,6 @@
     "unique_target_hours": 2208,
     "selected_target_hours": 2208
   },
-  "eia_event_peak": {
-    "eia_demand_mw": 162648,
-    "pjm_forecast_mw": 166074,
-    "weekly_naive_mw": 121815,
-    "hour_ending": "2026-07-02T18:00:00-04:00",
-    "forecast_evaluated_at": "2026-07-01T11:45:00-04:00"
-  },
   "results": {
     "lag_1h": {
       "issued_pjm": {
