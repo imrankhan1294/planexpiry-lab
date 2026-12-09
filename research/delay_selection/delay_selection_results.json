@@ -1,0 +1,164 @@
+[
+  {
+    "scenario": "selective",
+    "policy": "recent_arrivals",
+    "phase": "before",
+    "observations": 9600,
+    "coverage": 0.909583,
+    "width": 3.390389,
+    "interval_score": 4.132189
+  },
+  {
+    "scenario": "selective",
+    "policy": "recent_arrivals",
+    "phase": "first_48",
+    "observations": 1152,
+    "coverage": 0.664062,
+    "width": 3.557404,
+    "interval_score": 9.911491
+  },
+  {
+    "scenario": "selective",
+    "policy": "recent_arrivals",
+    "phase": "settled",
+    "observations": 14400,
+    "coverage": 0.905486,
+    "width": 6.099201,
+    "interval_score": 7.515825
+  },
+  {
+    "scenario": "selective",
+    "policy": "complete_cohort",
+    "phase": "before",
+    "observations": 9600,
+    "coverage": 0.909167,
+    "width": 3.39189,
+    "interval_score": 4.134071
+  },
+  {
+    "scenario": "selective",
+    "policy": "complete_cohort",
+    "phase": "first_48",
+    "observations": 1152,
+    "coverage": 0.640625,
+    "width": 3.348694,
+    "interval_score": 10.430111
+  },
+  {
+    "scenario": "selective",
+    "policy": "complete_cohort",
+    "phase": "settled",
+    "observations": 14400,
+    "coverage": 0.905694,
+    "width": 6.106461,
+    "interval_score": 7.521182
+  },
+  {
+    "scenario": "selective",
+    "policy": "instant_oracle",
+    "phase": "before",
+    "observations": 9600,
+    "coverage": 0.909062,
+    "width": 3.380023,
+    "interval_score": 4.145659
+  },
+  {
+    "scenario": "selective",
+    "policy": "instant_oracle",
+    "phase": "first_48",
+    "observations": 1152,
+    "coverage": 0.71875,
+    "width": 4.044487,
+    "interval_score": 9.075001
+  },
+  {
+    "scenario": "selective",
+    "policy": "instant_oracle",
+    "phase": "settled",
+    "observations": 14400,
+    "coverage": 0.906806,
+    "width": 6.102682,
+    "interval_score": 7.504405
+  },
+  {
+    "scenario": "shuffled",
+    "policy": "recent_arrivals",
+    "phase": "before",
+    "observations": 9600,
+    "coverage": 0.908437,
+    "width": 3.370827,
+    "interval_score": 4.140837
+  },
+  {
+    "scenario": "shuffled",
+    "policy": "recent_arrivals",
+    "phase": "first_48",
+    "observations": 1152,
+    "coverage": 0.703993,
+    "width": 3.847142,
+    "interval_score": 9.371858
+  },
+  {
+    "scenario": "shuffled",
+    "policy": "recent_arrivals",
+    "phase": "settled",
+    "observations": 14400,
+    "coverage": 0.908056,
+    "width": 6.109852,
+    "interval_score": 7.510453
+  },
+  {
+    "scenario": "shuffled",
+    "policy": "complete_cohort",
+    "phase": "before",
+    "observations": 9600,
+    "coverage": 0.909167,
+    "width": 3.39189,
+    "interval_score": 4.134071
+  },
+  {
+    "scenario": "shuffled",
+    "policy": "complete_cohort",
+    "phase": "first_48",
+    "observations": 1152,
+    "coverage": 0.640625,
+    "width": 3.348694,
+    "interval_score": 10.430111
+  },
+  {
+    "scenario": "shuffled",
+    "policy": "complete_cohort",
+    "phase": "settled",
+    "observations": 14400,
+    "coverage": 0.905694,
+    "width": 6.106461,
+    "interval_score": 7.521182
+  },
+  {
+    "scenario": "shuffled",
+    "policy": "instant_oracle",
+    "phase": "before",
+    "observations": 9600,
+    "coverage": 0.909062,
+    "width": 3.380023,
+    "interval_score": 4.145659
+  },
+  {
+    "scenario": "shuffled",
+    "policy": "instant_oracle",
+    "phase": "first_48",
+    "observations": 1152,
+    "coverage": 0.71875,
+    "width": 4.044487,
+    "interval_score": 9.075001
+  },
+  {
+    "scenario": "shuffled",
+    "policy": "instant_oracle",
+    "phase": "settled",
+    "observations": 14400,
+    "coverage": 0.906806,
+    "width": 6.102682,
+    "interval_score": 7.504405
+  }
+]
