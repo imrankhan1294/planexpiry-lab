@@ -1,0 +1,843 @@
+{
+  "cohort_size": 128,
+  "regime_miss_probabilities": {
+    "degraded": 0.19,
+    "near_threshold": 0.1,
+    "nominal": 0.06
+  },
+  "rows": [
+    {
+      "age": 1,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 18,
+        "true_pass": 382
+      },
+      "cohorts": 400,
+      "label_fraction": 1.0,
+      "mean_bound_width": 0.0,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 18,
+        "true_pass": 382
+      },
+      "oracle_fail": 18,
+      "regime": "nominal",
+      "scenario": "complete"
+    },
+    {
+      "age": 8,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 18,
+        "true_pass": 382
+      },
+      "cohorts": 400,
+      "label_fraction": 1.0,
+      "mean_bound_width": 0.0,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 18,
+        "true_pass": 382
+      },
+      "oracle_fail": 18,
+      "regime": "nominal",
+      "scenario": "complete"
+    },
+    {
+      "age": 32,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 18,
+        "true_pass": 382
+      },
+      "cohorts": 400,
+      "label_fraction": 1.0,
+      "mean_bound_width": 0.0,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 18,
+        "true_pass": 382
+      },
+      "oracle_fail": 18,
+      "regime": "nominal",
+      "scenario": "complete"
+    },
+    {
+      "age": 96,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 18,
+        "true_pass": 382
+      },
+      "cohorts": 400,
+      "label_fraction": 1.0,
+      "mean_bound_width": 0.0,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 18,
+        "true_pass": 382
+      },
+      "oracle_fail": 18,
+      "regime": "nominal",
+      "scenario": "complete"
+    },
+    {
+      "age": 1,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 368,
+        "true_fail": 0,
+        "true_pass": 32
+      },
+      "cohorts": 400,
+      "label_fraction": 0.86457,
+      "mean_bound_width": 0.13543,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 18,
+        "pending": 0,
+        "true_fail": 0,
+        "true_pass": 382
+      },
+      "oracle_fail": 18,
+      "regime": "nominal",
+      "scenario": "selective"
+    },
+    {
+      "age": 8,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 56,
+        "true_fail": 0,
+        "true_pass": 344
+      },
+      "cohorts": 400,
+      "label_fraction": 0.947715,
+      "mean_bound_width": 0.052285,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 18,
+        "pending": 0,
+        "true_fail": 0,
+        "true_pass": 382
+      },
+      "oracle_fail": 18,
+      "regime": "nominal",
+      "scenario": "selective"
+    },
+    {
+      "age": 32,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 27,
+        "true_fail": 2,
+        "true_pass": 371
+      },
+      "cohorts": 400,
+      "label_fraction": 0.980918,
+      "mean_bound_width": 0.019082,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 16,
+        "pending": 0,
+        "true_fail": 2,
+        "true_pass": 382
+      },
+      "oracle_fail": 18,
+      "regime": "nominal",
+      "scenario": "selective"
+    },
+    {
+      "age": 96,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 27,
+        "true_fail": 2,
+        "true_pass": 371
+      },
+      "cohorts": 400,
+      "label_fraction": 0.980918,
+      "mean_bound_width": 0.019082,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 16,
+        "pending": 0,
+        "true_fail": 2,
+        "true_pass": 382
+      },
+      "oracle_fail": 18,
+      "regime": "nominal",
+      "scenario": "selective"
+    },
+    {
+      "age": 1,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 388,
+        "true_fail": 3,
+        "true_pass": 9
+      },
+      "cohorts": 400,
+      "label_fraction": 0.86457,
+      "mean_bound_width": 0.13543,
+      "observed": {
+        "false_fail": 7,
+        "false_pass": 4,
+        "pending": 0,
+        "true_fail": 14,
+        "true_pass": 375
+      },
+      "oracle_fail": 18,
+      "regime": "nominal",
+      "scenario": "shuffled"
+    },
+    {
+      "age": 8,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 236,
+        "true_fail": 9,
+        "true_pass": 155
+      },
+      "cohorts": 400,
+      "label_fraction": 0.947715,
+      "mean_bound_width": 0.052285,
+      "observed": {
+        "false_fail": 4,
+        "false_pass": 5,
+        "pending": 0,
+        "true_fail": 13,
+        "true_pass": 378
+      },
+      "oracle_fail": 18,
+      "regime": "nominal",
+      "scenario": "shuffled"
+    },
+    {
+      "age": 32,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 73,
+        "true_fail": 14,
+        "true_pass": 313
+      },
+      "cohorts": 400,
+      "label_fraction": 0.980918,
+      "mean_bound_width": 0.019082,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 4,
+        "pending": 0,
+        "true_fail": 14,
+        "true_pass": 382
+      },
+      "oracle_fail": 18,
+      "regime": "nominal",
+      "scenario": "shuffled"
+    },
+    {
+      "age": 96,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 73,
+        "true_fail": 14,
+        "true_pass": 313
+      },
+      "cohorts": 400,
+      "label_fraction": 0.980918,
+      "mean_bound_width": 0.019082,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 4,
+        "pending": 0,
+        "true_fail": 14,
+        "true_pass": 382
+      },
+      "oracle_fail": 18,
+      "regime": "nominal",
+      "scenario": "shuffled"
+    },
+    {
+      "age": 1,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 211,
+        "true_pass": 189
+      },
+      "cohorts": 400,
+      "label_fraction": 1.0,
+      "mean_bound_width": 0.0,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 211,
+        "true_pass": 189
+      },
+      "oracle_fail": 211,
+      "regime": "near_threshold",
+      "scenario": "complete"
+    },
+    {
+      "age": 8,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 211,
+        "true_pass": 189
+      },
+      "cohorts": 400,
+      "label_fraction": 1.0,
+      "mean_bound_width": 0.0,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 211,
+        "true_pass": 189
+      },
+      "oracle_fail": 211,
+      "regime": "near_threshold",
+      "scenario": "complete"
+    },
+    {
+      "age": 32,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 211,
+        "true_pass": 189
+      },
+      "cohorts": 400,
+      "label_fraction": 1.0,
+      "mean_bound_width": 0.0,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 211,
+        "true_pass": 189
+      },
+      "oracle_fail": 211,
+      "regime": "near_threshold",
+      "scenario": "complete"
+    },
+    {
+      "age": 96,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 211,
+        "true_pass": 189
+      },
+      "cohorts": 400,
+      "label_fraction": 1.0,
+      "mean_bound_width": 0.0,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 211,
+        "true_pass": 189
+      },
+      "oracle_fail": 211,
+      "regime": "near_threshold",
+      "scenario": "complete"
+    },
+    {
+      "age": 1,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 396,
+        "true_fail": 0,
+        "true_pass": 4
+      },
+      "cohorts": 400,
+      "label_fraction": 0.832988,
+      "mean_bound_width": 0.167012,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 211,
+        "pending": 0,
+        "true_fail": 0,
+        "true_pass": 189
+      },
+      "oracle_fail": 211,
+      "regime": "near_threshold",
+      "scenario": "selective"
+    },
+    {
+      "age": 8,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 284,
+        "true_fail": 0,
+        "true_pass": 116
+      },
+      "cohorts": 400,
+      "label_fraction": 0.921445,
+      "mean_bound_width": 0.078555,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 210,
+        "pending": 0,
+        "true_fail": 1,
+        "true_pass": 189
+      },
+      "oracle_fail": 211,
+      "regime": "near_threshold",
+      "scenario": "selective"
+    },
+    {
+      "age": 32,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 166,
+        "true_fail": 72,
+        "true_pass": 162
+      },
+      "cohorts": 400,
+      "label_fraction": 0.970527,
+      "mean_bound_width": 0.029473,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 139,
+        "pending": 0,
+        "true_fail": 72,
+        "true_pass": 189
+      },
+      "oracle_fail": 211,
+      "regime": "near_threshold",
+      "scenario": "selective"
+    },
+    {
+      "age": 96,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 166,
+        "true_fail": 72,
+        "true_pass": 162
+      },
+      "cohorts": 400,
+      "label_fraction": 0.970527,
+      "mean_bound_width": 0.029473,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 139,
+        "pending": 0,
+        "true_fail": 72,
+        "true_pass": 189
+      },
+      "oracle_fail": 211,
+      "regime": "near_threshold",
+      "scenario": "selective"
+    },
+    {
+      "age": 1,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 295,
+        "true_fail": 105,
+        "true_pass": 0
+      },
+      "cohorts": 400,
+      "label_fraction": 0.832988,
+      "mean_bound_width": 0.167012,
+      "observed": {
+        "false_fail": 18,
+        "false_pass": 44,
+        "pending": 0,
+        "true_fail": 167,
+        "true_pass": 171
+      },
+      "oracle_fail": 211,
+      "regime": "near_threshold",
+      "scenario": "shuffled"
+    },
+    {
+      "age": 8,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 230,
+        "true_fail": 154,
+        "true_pass": 16
+      },
+      "cohorts": 400,
+      "label_fraction": 0.921445,
+      "mean_bound_width": 0.078555,
+      "observed": {
+        "false_fail": 12,
+        "false_pass": 25,
+        "pending": 0,
+        "true_fail": 186,
+        "true_pass": 177
+      },
+      "oracle_fail": 211,
+      "regime": "near_threshold",
+      "scenario": "shuffled"
+    },
+    {
+      "age": 32,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 137,
+        "true_fail": 189,
+        "true_pass": 74
+      },
+      "cohorts": 400,
+      "label_fraction": 0.970527,
+      "mean_bound_width": 0.029473,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 21,
+        "pending": 0,
+        "true_fail": 190,
+        "true_pass": 189
+      },
+      "oracle_fail": 211,
+      "regime": "near_threshold",
+      "scenario": "shuffled"
+    },
+    {
+      "age": 96,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 137,
+        "true_fail": 189,
+        "true_pass": 74
+      },
+      "cohorts": 400,
+      "label_fraction": 0.970527,
+      "mean_bound_width": 0.029473,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 21,
+        "pending": 0,
+        "true_fail": 190,
+        "true_pass": 189
+      },
+      "oracle_fail": 211,
+      "regime": "near_threshold",
+      "scenario": "shuffled"
+    },
+    {
+      "age": 1,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 399,
+        "true_pass": 1
+      },
+      "cohorts": 400,
+      "label_fraction": 1.0,
+      "mean_bound_width": 0.0,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 399,
+        "true_pass": 1
+      },
+      "oracle_fail": 399,
+      "regime": "degraded",
+      "scenario": "complete"
+    },
+    {
+      "age": 8,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 399,
+        "true_pass": 1
+      },
+      "cohorts": 400,
+      "label_fraction": 1.0,
+      "mean_bound_width": 0.0,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 399,
+        "true_pass": 1
+      },
+      "oracle_fail": 399,
+      "regime": "degraded",
+      "scenario": "complete"
+    },
+    {
+      "age": 32,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 399,
+        "true_pass": 1
+      },
+      "cohorts": 400,
+      "label_fraction": 1.0,
+      "mean_bound_width": 0.0,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 399,
+        "true_pass": 1
+      },
+      "oracle_fail": 399,
+      "regime": "degraded",
+      "scenario": "complete"
+    },
+    {
+      "age": 96,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 399,
+        "true_pass": 1
+      },
+      "cohorts": 400,
+      "label_fraction": 1.0,
+      "mean_bound_width": 0.0,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 0,
+        "true_fail": 399,
+        "true_pass": 1
+      },
+      "oracle_fail": 399,
+      "regime": "degraded",
+      "scenario": "complete"
+    },
+    {
+      "age": 1,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 400,
+        "true_fail": 0,
+        "true_pass": 0
+      },
+      "cohorts": 400,
+      "label_fraction": 0.760527,
+      "mean_bound_width": 0.239473,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 398,
+        "pending": 0,
+        "true_fail": 1,
+        "true_pass": 1
+      },
+      "oracle_fail": 399,
+      "regime": "degraded",
+      "scenario": "selective"
+    },
+    {
+      "age": 8,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 363,
+        "true_fail": 36,
+        "true_pass": 1
+      },
+      "cohorts": 400,
+      "label_fraction": 0.863223,
+      "mean_bound_width": 0.136777,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 333,
+        "pending": 0,
+        "true_fail": 66,
+        "true_pass": 1
+      },
+      "oracle_fail": 399,
+      "regime": "degraded",
+      "scenario": "selective"
+    },
+    {
+      "age": 32,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 27,
+        "true_fail": 372,
+        "true_pass": 1
+      },
+      "cohorts": 400,
+      "label_fraction": 0.94832,
+      "mean_bound_width": 0.05168,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 24,
+        "pending": 0,
+        "true_fail": 375,
+        "true_pass": 1
+      },
+      "oracle_fail": 399,
+      "regime": "degraded",
+      "scenario": "selective"
+    },
+    {
+      "age": 96,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 27,
+        "true_fail": 372,
+        "true_pass": 1
+      },
+      "cohorts": 400,
+      "label_fraction": 0.94832,
+      "mean_bound_width": 0.05168,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 24,
+        "pending": 0,
+        "true_fail": 375,
+        "true_pass": 1
+      },
+      "oracle_fail": 399,
+      "regime": "degraded",
+      "scenario": "selective"
+    },
+    {
+      "age": 1,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 14,
+        "true_fail": 386,
+        "true_pass": 0
+      },
+      "cohorts": 400,
+      "label_fraction": 0.760527,
+      "mean_bound_width": 0.239473,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 1,
+        "pending": 0,
+        "true_fail": 398,
+        "true_pass": 1
+      },
+      "oracle_fail": 399,
+      "regime": "degraded",
+      "scenario": "shuffled"
+    },
+    {
+      "age": 8,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 4,
+        "true_fail": 396,
+        "true_pass": 0
+      },
+      "cohorts": 400,
+      "label_fraction": 0.863223,
+      "mean_bound_width": 0.136777,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 1,
+        "pending": 0,
+        "true_fail": 398,
+        "true_pass": 1
+      },
+      "oracle_fail": 399,
+      "regime": "degraded",
+      "scenario": "shuffled"
+    },
+    {
+      "age": 32,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 2,
+        "true_fail": 398,
+        "true_pass": 0
+      },
+      "cohorts": 400,
+      "label_fraction": 0.94832,
+      "mean_bound_width": 0.05168,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 1,
+        "pending": 0,
+        "true_fail": 398,
+        "true_pass": 1
+      },
+      "oracle_fail": 399,
+      "regime": "degraded",
+      "scenario": "shuffled"
+    },
+    {
+      "age": 96,
+      "bounded": {
+        "false_fail": 0,
+        "false_pass": 0,
+        "pending": 2,
+        "true_fail": 398,
+        "true_pass": 0
+      },
+      "cohorts": 400,
+      "label_fraction": 0.94832,
+      "mean_bound_width": 0.05168,
+      "observed": {
+        "false_fail": 0,
+        "false_pass": 1,
+        "pending": 0,
+        "true_fail": 398,
+        "true_pass": 1
+      },
+      "oracle_fail": 399,
+      "regime": "degraded",
+      "scenario": "shuffled"
+    }
+  ],
+  "seed_range": [
+    1000,
+    1399
+  ],
+  "target": "9/10"
+}
