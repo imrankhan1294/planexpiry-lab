@@ -4,6 +4,10 @@
 
 The example is a fictional reschedule. Before it can proceed, the agent needs current permission and evidence that the selected route still has a slot and an acceptable fare. Checking both routes is wasteful; skipping a necessary check is worse. **The planner chooses what to check. The evidence decides the verdict.**
 
+## When exact retrieval uses yesterday’s bounds
+
+[Exact top-k across index generations](retrieval-prefix-bound/SNAPSHOT.md) shows why a search can silently miss a newly promoted document if it screens candidates with old bounds. In 256 synthetic cases, a version-matched search agreed with exhaustive ranking throughout; mixed generations missed the winner in all 128 deliberately targeted updates but passed all 128 small-change cases.
+
 ## Run it in a minute
 
 Python 3.10+, standard library only. No keys, network calls or real accounts.

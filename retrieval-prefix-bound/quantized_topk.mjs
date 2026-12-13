@@ -1,3 +1,5 @@
+import {pathToFileURL} from "node:url";
+
 /**
  * Can a quantized top five still be exact?
  *
@@ -182,5 +184,8 @@ function tests() {
   return "7 test groups passed";
 }
 
-if (process.argv.includes("--test")) console.log(tests());
-else console.log(JSON.stringify(benchmark(), null, 2));
+export {build, scan};
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  if (process.argv.includes("--test")) console.log(tests());
+  else console.log(JSON.stringify(benchmark(), null, 2));
+}
