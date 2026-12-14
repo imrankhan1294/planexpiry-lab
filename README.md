@@ -8,6 +8,8 @@ The example is a fictional reschedule. Before it can proceed, the agent needs cu
 
 [Exact top-k across index generations](retrieval-prefix-bound/SNAPSHOT.md) shows why a search can silently miss a newly promoted document if it screens candidates with old bounds. In 256 synthetic cases, a version-matched search agreed with exhaustive ranking throughout; mixed generations missed the winner in all 128 deliberately targeted updates but passed all 128 small-change cases.
 
+[Numeric explanation replay](research/number-binding/README.md) tests whether the right number is attached to the right assertion, even when the cited source also matches.
+
 ## Run it in a minute
 
 Python 3.10+, standard library only. No keys, network calls or real accounts.
